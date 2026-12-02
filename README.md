@@ -37,5 +37,17 @@ The engine supports five distinct continuous-curve models, allowing it to mimic 
 4. **Power Law (SEO / Content):** Diminishes very slowly and compounds over time without a rigid ceiling.
 5. **Shifted Sigmoid (Events / PR):** Yields zero results until a massive minimum entry cost (e.g., a trade show sponsorship) is crossed.
 
+Each curve is scaled to the channel's own past spend, so the plan is the same whether spend is entered in K, pounds or millions. The curve shape constants are assumptions and live at the top of `engine.py`.
+
+---
+
+## 🛠️ Run locally
+
+```bash
+pip install -r requirements-dev.txt
+streamlit run app.py          # add GEMINI_API_KEY to .streamlit/secrets.toml to enable the AI advisor
+pytest                        # engine + headless app tests
+```
+
 ---
 https://vaibhavtiwar1-marketing-budget-optimizer-app-srt8k5.streamlit.app/
