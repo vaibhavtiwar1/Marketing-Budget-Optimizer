@@ -1,6 +1,23 @@
 [theme]
-primaryColor = "#00FFAA"
-backgroundColor = "#130f26"
-secondaryBackgroundColor = "#1f183b"
-textColor = "#F8FAFC"
-font = "monospace"
+base = "dark"
+primaryColor = "#F28C38"
+backgroundColor = "#121211"
+secondaryBackgroundColor = "#1C1B19"
+textColor = "#E9E6DF"
+borderColor = "#2E2D2A"
+linkColor = "#E9E6DF"
+font = "IBM Plex Sans:https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+codeFont = "IBM Plex Mono:https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap"
+headingFontWeights = [600, 600, 500]
+headingFontSizes = ["2rem", "1.25rem", "1rem"]
+baseRadius = "4px"
+buttonRadius = "4px"
+showWidgetBorder = true
+chartCategoricalColors = ["#F28C38", "#8F8B84", "#C9C4BA", "#5E5B55", "#B7A58C"]
+
+[theme.sidebar]
+backgroundColor = "#171715"
+secondaryBackgroundColor = "#201F1D"
+
+[server]
+runOnSave = true
